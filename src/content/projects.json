@@ -32,6 +32,7 @@
     "description": "Datavolve is a tiny, type-safe TypeScript library for versioning persisted client data, safely evolving old localStorage, IndexedDB, or JSON state to the current shape through forward-only transforms with zero dependencies in 258 bytes.",
     "tags": ["data versioning", "migrations", "typescript"],
     "href": "https://datavolve.psdcoder.dev",
+    "logo": "projects/datavolve.svg",
     "order": 5
   },
   {
