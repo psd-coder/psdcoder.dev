@@ -4,11 +4,20 @@ import path from "node:path";
 import { createHash } from "node:crypto";
 import postcssPresetEnv from "postcss-preset-env";
 import sitemap from "@astrojs/sitemap";
+import umami from "@yeskunall/astro-umami";
 
 export default defineConfig({
   site: "https://psdcoder.dev",
   compressHTML: true,
-  integrations: [sitemap()],
+  integrations: [
+    sitemap(),
+    umami({
+      id: "7fd4ff4e-ce22-4134-8f8a-ff80bb0e83e0",
+      endpointUrl: "https://t.psdcoder.dev",
+      trackerScriptName: "p.js",
+      domains: ["psdcoder.dev"],
+    }),
+  ],
   fonts: [
     {
       provider: fontProviders.google(),

@@ -11,6 +11,9 @@ importers:
 
   .:
     dependencies:
+      '@yeskunall/astro-umami':
+        specifier: ^0.0.10
+        version: 0.0.10(astro@7.4.7(@types/node@24.12.2)(yaml@2.9.1))
       postcss-preset-env:
         specifier: ^11.6.2
         version: 11.6.2(postcss@8.5.32)
@@ -1413,6 +1416,11 @@ packages:
 
   '@vscode/l10n@0.0.18':
     resolution: {integrity: sha512-KYSIHVmslkaCDyw013pphY+d7x1qV8IZupYfeIfzNA+nsaWHbn5uPuQRvdRFsa9zFzGeudPuoGoZ1Op4jrJXIQ==}
+
+  '@yeskunall/astro-umami@0.0.10':
+    resolution: {integrity: sha512-u1iNqKKfS9Qkrz1NxMggi5928ptH2ZevMZ2ghaTUdHocQf8XqEhWZlv3DuCz2p0928Gh6/7kBQXDzzt1M7j0dA==}
+    peerDependencies:
+      astro: ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0
 
   ajv-draft-04@1.0.0:
     resolution: {integrity: sha512-mv00Te6nmYbRp5DCwclxtt7yV/joXJPGS7nM+97GdxvuttCOfgI3K4U25zboyeX0O+myI8ERluxQe5wljMmVIw==}
@@ -3813,6 +3821,10 @@ snapshots:
       vscode-uri: 3.2.0
 
   '@vscode/l10n@0.0.18': {}
+
+  '@yeskunall/astro-umami@0.0.10(astro@7.4.7(@types/node@24.12.2)(yaml@2.9.1))':
+    dependencies:
+      astro: 7.4.7(@types/node@24.12.2)(yaml@2.9.1)
 
   ajv-draft-04@1.0.0(ajv@8.18.0):
     optionalDependencies:
