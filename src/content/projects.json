@@ -59,7 +59,7 @@
     "name": "Code-to-Markup",
     "description": "Convert code snippets into beautifully highlighted, self-contained HTML markup ready to paste into slides, docs, or emails.",
     "tags": ["syntax highlighting", "html", "tooling"],
-    "href": "https://psd-coder.github.io/code-to-markup/",
+    "href": "https://code-to-markup.psdcoder.dev/",
     "logo": "projects/code-to-markup.svg",
     "order": 7
   }
