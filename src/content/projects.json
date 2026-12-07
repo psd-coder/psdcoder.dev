@@ -1,7 +1,7 @@
 [
   {
     "id": "typed-channel",
-    "name": "Typed-Channel",
+    "name": "Typed Channel",
     "description": "Type-safe communication channel for sending and receiving messages between different contexts — workers, iframes, tabs, Figma plugins.",
     "tags": ["communication", "events", "typescript"],
     "href": "https://typed-channel.psdcoder.dev",
@@ -19,7 +19,7 @@
   },
   {
     "id": "astro-pigment",
-    "name": "Astro-Pigment",
+    "name": "Astro Pigment",
     "description": "Astro 6 documentation theme that turns markdown content into a polished docs site with dark mode, interactive playgrounds, SEO routes, and LLM-friendly endpoints in a single integration.",
     "tags": ["astro", "documentation", "theme"],
     "href": "https://astro-pigment.psdcoder.dev",
@@ -37,7 +37,7 @@
   },
   {
     "id": "nanostores-devtools",
-    "name": "Nanostores-Devtools",
+    "name": "Nanostores Devtools",
     "description": "Inspect Nano Stores state in the Redux DevTools extension: a bundler plugin names every store after the code you wrote, so each store becomes a key in one state tree and every write shows up as a named row in the timeline, with no per-store setup.",
     "tags": ["nanostores", "devtools", "debugging", "bundler plugin"],
     "href": "https://nanostores-devtools.psdcoder.dev",
@@ -56,7 +56,7 @@
   },
   {
     "id": "azulejo-generator",
-    "name": "Azulejo-Generator",
+    "name": "Azulejo Generator",
     "description": "Browser editor that paints your logos and labels onto a wall of Portuguese azulejo tiles, each with its own glaze, chips and worn edges. Pick from dozens of historical palettes, borders and motifs, or hit Randomize, then export a PNG for a cover or page header.",
     "tags": ["image generator", "azulejo", "webgl"],
     "href": "https://azulejo.psdcoder.dev",
@@ -65,7 +65,7 @@
   },
   {
     "id": "code-to-markup",
-    "name": "Code-to-Markup",
+    "name": "Code to Markup",
     "description": "Convert code snippets into beautifully highlighted, self-contained HTML markup ready to paste into slides, docs, or emails.",
     "tags": ["syntax highlighting", "html", "tooling"],
     "href": "https://code-to-markup.psdcoder.dev/",
