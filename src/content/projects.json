@@ -55,12 +55,21 @@
     "order": 6
   },
   {
+    "id": "azulejo-generator",
+    "name": "Azulejo-Generator",
+    "description": "Browser editor that paints your logos and labels onto a wall of Portuguese azulejo tiles, each with its own glaze, chips and worn edges. Pick from dozens of historical palettes, borders and motifs, or hit Randomize, then export a PNG for a cover or page header.",
+    "tags": ["image generator", "azulejo", "webgl"],
+    "href": "https://azulejo.psdcoder.dev",
+    "logo": "projects/azulejo-generator.png",
+    "order": 7
+  },
+  {
     "id": "code-to-markup",
     "name": "Code-to-Markup",
     "description": "Convert code snippets into beautifully highlighted, self-contained HTML markup ready to paste into slides, docs, or emails.",
     "tags": ["syntax highlighting", "html", "tooling"],
     "href": "https://code-to-markup.psdcoder.dev/",
     "logo": "projects/code-to-markup.svg",
-    "order": 7
+    "order": 8
   }
 ]

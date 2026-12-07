@@ -1,6 +1,8 @@
 ---
 import type { CollectionEntry } from "astro:content";
+import type { ImageMetadata } from "astro";
 import type { SvgComponent } from "astro/types";
+import { Image } from "astro:assets";
 import { Card } from "~/components/ui/Card";
 import styles from "./styles.module.css";
 
@@ -8,22 +10,24 @@ type Props = {
   project: CollectionEntry<"projects">;
 };
 
-const logos = import.meta.glob<{ default: SvgComponent }>("../../../assets/projects/*.svg");
+const svgLogos = import.meta.glob<{ default: SvgComponent }>("../../../assets/projects/*.svg");
+const pngLogos = import.meta.glob<{ default: ImageMetadata }>("../../../assets/projects/*.png");
 
 const { project } = Astro.props;
 const { name, description, role, tags, href, logo } = project.data;
 
-let Logo: SvgComponent | undefined;
-if (logo) {
-  const loadLogo = logos[`../../../assets/${logo}`];
-  if (!loadLogo) throw new Error(`Project logo not found: ${logo}`);
-  Logo = (await loadLogo()).default;
-}
+const logoPath = `../../../assets/${logo}`;
+const SvgLogo = (await svgLogos[logoPath]?.())?.default;
+const pngLogo = (await pngLogos[logoPath]?.())?.default;
+if (logo && !SvgLogo && !pngLogo) throw new Error(`Project logo not found: ${logo}`);
 ---
 
 <li>
   <Card class:list={[styles.project, !logo && styles.noLogo]}>
-    {Logo && <Logo class={styles.logo} width="44" height="44" aria-hidden="true" />}
+    {SvgLogo && <SvgLogo class={styles.logo} width="44" height="44" aria-hidden="true" />}
+    {pngLogo && (
+      <Image class={styles.logo} src={pngLogo} width={44} height={44} densities={[2, 3]} alt="" />
+    )}
     <span class={styles.content}>
       <span class={styles.heading}>
         <h3 class={styles.title}>
